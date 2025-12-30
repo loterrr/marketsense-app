@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pandas
+scikit-learn
+python-multipart
+sqlalchemy
+mysql-connector-python
+psycopg2-binary
+joblib
+textblob
+requests
